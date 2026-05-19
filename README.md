@@ -1,11 +1,11 @@
 # E-Commerce Data Engineering & Sales Analytics Pipeline
-An end-to-end data analytics project simulating a production-level workflow: raw data generation and cleaning in Python, relational database storage and advanced business querying in MySQL, and interactive visualization in Power BI.
+An end-to-end data analytics project simulating a production-level workflow: cleaning in Python, relational database storage and advanced business querying in MySQL, and interactive visualization in Power BI.
 
 ## 📊 Dashboard Preview
 ![E-Commerce Dashboard](dashboard_screenshot.png)
 
 ## 🛠️ Tech Stack & Skills Demonstrated
-* **Python (Pandas, NumPy):** Synthetic data generation, handling missing data, data type casting, and feature engineering.
+* **Python (Pandas, NumPy):** handling missing data, data type casting, and feature engineering.
 * **MySQL:** Relational database design, table architecture, data aggregation, conditional logical operators (`CASE WHEN`), and business metrics calculation.
 * **Power BI:** Data modeling, DAX measure creation (`SUM`, `COUNT`, `DIVIDE`), interactive report layout, and dynamic slicers.
 
